@@ -246,6 +246,13 @@ Useful scripts:
 
 `tzadik.js` is in early MVP development. The first implementation focuses on a small, safe runtime plus Vite budget reporting. The roadmap includes deeper script attribution, a full dev overlay, speculation rules support, framework adapters, and a local dashboard.
 
+Planning documents:
+
+- [Roadmap](./docs/ROADMAP.md)
+- [Implementation status](./docs/IMPLEMENTATION-STATUS.md)
+- [Competitive landscape](./docs/COMPETITIVE-LANDSCAPE.md)
+- [Research and implementation plan](./docs/tzadik-js-research-and-implementation-plan.md)
+
 ## License
 
 MIT. See [LICENSE](./LICENSE).
